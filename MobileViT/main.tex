@@ -1,0 +1,133 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{graphicx}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{xcolor}
+\usepackage{cite}
+
+\title{Lightweight Image Understanding for Everyday Objects:\\
+Classification, Attributes, and Text--Image Retrieval}
+
+\author{\IEEEauthorblockN{Prashant Umrao et al.}
+\IEEEauthorblockA{Department of Computer Science\\
+Your Institute\\
+Email: you@example.com}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We build a CPU-only MobileViT-based system for classifying 10 everyday object classes, predicting visual attributes, and performing text$\rightarrow$image retrieval. We compare performance across a small curated dataset (Dataset-A, $\sim$600 images) and a larger pooled dataset (Dataset-B, $\sim$3.7K images after mapping). Our results show improved generalization with dataset scale and diversity.
+\end{abstract}
+
+\section{Introduction}
+Briefly motivate lightweight image understanding and components (classification, attributes, retrieval). State the two evaluation axes: \emph{Model vs. Model} and \emph{Dataset vs. Dataset}.
+
+\section{Related Work}
+Vision Transformers for mobile (MobileViT), lightweight recognition; cross-modal retrieval with TF-IDF/linear projections as a simple baseline.
+
+\section{Datasets and Setup}
+\textbf{Datasets.} 10 object classes across Dataset-A (train/val $\approx$ 480/120) and Dataset-B (train/val $\approx$ 2417/1279 after mapping to 10 classes).
+\textbf{Splitting.} Identity-disjoint per class (by \texttt{instance\_id}).
+\textbf{Model.} MobileViT-S trained from scratch at 96$\times$96 (no pretrained weights).
+\textbf{Losses.} Cross-entropy for class, attribute heads; contrastive (InfoNCE) for retrieval with warm-up.
+\textbf{Compute.} CPU-only.
+
+\section{Experiments}
+\subsection{Training Details}
+Epochs, lr schedule, augmentations, batch size; identical code for both datasets.
+
+\subsection{Metrics}
+Top-1 accuracy; macro/weighted F1; confusion matrix; text$\rightarrow$image Recall@K; image$\rightarrow$image Recall@K (class-identity proxy); t-SNE visualization.
+
+\subsection{Training Curves}
+\label{sec:training-curves}
+We report the evolution of train loss and validation accuracy over epochs for both datasets.
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[b]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{analysis_A/loss_curveA.png}
+    \vspace{2pt}
+    \small Dataset-A: Train loss
+\end{minipage}\hfill
+\begin{minipage}[b]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{analysis_A/val_acc_curveA.png}
+    \vspace{2pt}
+    \small Dataset-A: Val accuracy
+\end{minipage}
+\caption{Training progress on Dataset-A.}
+\label{fig:curvesA}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\begin{minipage}[b]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{analysis_B/loss_curveB.png}
+    \vspace{2pt}
+    \small Dataset-B: Train loss
+\end{minipage}\hfill
+\begin{minipage}[b]{0.48\linewidth}
+    \centering
+    \includegraphics[width=\linewidth]{analysis_B/val_acc_curveB.png}
+    \vspace{2pt}
+    \small Dataset-B: Val accuracy
+\end{minipage}
+\caption{Training progress on Dataset-B (pooled).}
+\label{fig:curvesB}
+\end{figure}
+
+\section{Results}
+\subsection{Dataset vs. Dataset}
+Report the following (fill actual numbers from \texttt{summary.json}):
+
+\begin{table}[h]
+\centering
+\caption{Classification and Retrieval Metrics}
+\begin{tabular}{lcccc}
+\toprule
+Dataset & Acc & Macro F1 & R@1 (T$\rightarrow$I) & R@5 \\
+\midrule
+A (val) & -- & -- & -- & -- \\
+B (val) & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Include confusion matrices and t-SNE plots:
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.46\textwidth]{analysis_A/confusion_matrix.png}
+\includegraphics[width=0.46\textwidth]{analysis_B/confusion_matrix.png}
+\caption{Confusion matrices for Dataset-A (left) and Dataset-B (right).}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.46\textwidth]{analysis_A/tsne_val.png}
+\includegraphics[width=0.46\textwidth]{analysis_B/tsne_val.png}
+\caption{t-SNE of MobileViT features on validation splits.}
+\end{figure}
+
+\subsection{Model vs. Model (optional if required)}
+Train a second tiny transformer (e.g., MobileViT-XXS or DeiT-Tiny) with identical settings; add table and plots comparing learning speed and stability.
+
+\subsection{Qualitative Analysis}
+Show 3–5 \emph{misclassifications} with comments (from \texttt{misclassified\_examples.json}); show retrieval galleries for 2 text queries and 2 image queries (top-6).
+
+\section{Discussion}
+Why Dataset-B improves (diversity, scale); error modes (e.g., color/material confusions, look-alikes); limits of TF-IDF vs stronger text encoders.
+
+\section{Conclusion}
+Summary and future work (self-supervised pretraining on the full 11k, better text modeling).
+
+\bibliographystyle{IEEEtran}
+% \bibliography{refs} % optional
+\end{document}
+

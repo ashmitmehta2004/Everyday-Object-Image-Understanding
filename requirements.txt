@@ -1,0 +1,17 @@
+﻿# Core training, evaluation, indexing, and inference
+torch
+torchvision
+timm
+numpy
+pandas
+Pillow
+scikit-learn
+
+# Demo application
+gradio
+
+# Evaluation plots
+matplotlib
+
+# Required for pooled XLSX dataset preparation
+openpyxl

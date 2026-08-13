@@ -1,0 +1,26 @@
+﻿# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Editor / LibreOffice temporary files
+.~lock.*
+*~
+*.swp
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Raw image datasets
+MobileViT/data/dataset_A/images/
+MobileViT/data/dataset_B/images/
+TinyViT/data/dataset_A/images/
+TinyViT/data/dataset_B/images/

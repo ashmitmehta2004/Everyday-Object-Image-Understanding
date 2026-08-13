@@ -1,0 +1,68 @@
+{
+  "class_names": [
+    "electronics_mouse",
+    "footwear_slippers",
+    "footwear_sneakers",
+    "homestorage_clothespin",
+    "medical_pill_strip",
+    "small_appliances_electric_kettle",
+    "sports_shuttlecock",
+    "stationery_calculator",
+    "stationery_pen",
+    "tableware_cup"
+  ],
+  "attr_heads": {
+    "\"color": {
+      "type": "softmax",
+      "values": [
+        "black",
+        "blue",
+        "brown",
+        "green",
+        "orange",
+        "pink",
+        "red",
+        "silver",
+        "transparent",
+        "violet",
+        "white",
+        "yellow"
+      ]
+    },
+    "condition": {
+      "type": "softmax",
+      "values": [
+        "broken",
+        "new",
+        "used"
+      ]
+    },
+    "material": {
+      "type": "softmax",
+      "values": [
+        "clay",
+        "feather",
+        "leather",
+        "metal",
+        "plastic",
+        "rubber"
+      ]
+    },
+    "shape": {
+      "type": "softmax",
+      "values": [
+        "A-shape \"",
+        "conical",
+        "cylindrical",
+        "cylindrical\"",
+        "elongated_oval",
+        "oval\"",
+        "rectangular",
+        "rectangular\""
+      ]
+    }
+  },
+  "emb_dim": 128,
+  "model_name": "tiny_vit_5m_224",
+  "img_size": 96
+}

@@ -1,0 +1,601 @@
+image_path,class_label,attributes,caption,split,instance_id
+images/calculator_01.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""amazon basics big display calculator with green on button""",train,calculator_A
+images/calculator_02.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""amazon basics big display calculator with green on button""",train,calculator_A
+images/calculator_03.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""amazon basics big display calculator with green on button""",train,calculator_A
+images/calculator_04.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""amazon basics big display calculator with green on button""",train,calculator_A
+images/calculator_05.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""amazon basics big display calculator with green on button""",train,calculator_A
+images/calculator_06.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""12 digit display calculator with orange on button""",train,calculator_B
+images/calculator_07.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""12 digit display calculator with orange on button""",train,calculator_B
+images/calculator_08.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""12 digit display calculator with orange on button""",train,calculator_B
+images/calculator_09.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""12 digit display calculator with orange on button""",train,calculator_B
+images/calculator_10.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""12 digit display calculator with orange on button""",train,calculator_B
+images/calculator_11.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio calculator with purple on button""",val,calculator_C
+images/calculator_12.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio calculator with purple on button""",val,calculator_C
+images/calculator_13.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio calculator with purple on button""",val,calculator_C
+images/calculator_14.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio calculator with purple on button""",val,calculator_C
+images/calculator_15.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio calculator with purple on button""",val,calculator_C
+images/calculator_16.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio flip cover general use calculator""",train,calculator_D
+images/calculator_17.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio flip cover general use calculator""",train,calculator_D
+images/calculator_18.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio flip cover general use calculator""",train,calculator_D
+images/calculator_19.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio flip cover general use calculator""",train,calculator_D
+images/calculator_20.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio flip cover general use calculator""",train,calculator_D
+images/calculator_21.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio shop calculator for daily use""",train,calculator_E
+images/calculator_22.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio shop calculator for daily use""",train,calculator_E
+images/calculator_23.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio shop calculator for daily use""",train,calculator_E
+images/calculator_24.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio shop calculator for daily use""",train,calculator_E
+images/calculator_25.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio shop calculator for daily use""",train,calculator_E
+images/calculator_26.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio 150 step check calculator""",val,calculator_F
+images/calculator_27.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio 150 step check calculator""",val,calculator_F
+images/calculator_28.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio 150 step check calculator""",val,calculator_F
+images/calculator_29.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio 150 step check calculator""",val,calculator_F
+images/calculator_30.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio 150 step check calculator""",val,calculator_F
+images/calculator_31.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""calculator with fancy toy type keys""",train,calculator_G
+images/calculator_32.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""calculator with fancy toy type keys""",train,calculator_G
+images/calculator_33.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""calculator with fancy toy type keys""",train,calculator_G
+images/calculator_34.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""calculator with fancy toy type keys""",train,calculator_G
+images/calculator_35.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""calculator with fancy toy type keys""",train,calculator_G
+images/calculator_36.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""14 digit broad display calculator""",val,calculator_H
+images/calculator_37.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""14 digit broad display calculator""",val,calculator_H
+images/calculator_38.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""14 digit broad display calculator""",val,calculator_H
+images/calculator_39.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""14 digit broad display calculator""",val,calculator_H
+images/calculator_40.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""14 digit broad display calculator""",val,calculator_H
+images/calculator_41.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""citizen large hd display calculator with green on button""",train,calculator_I
+images/calculator_42.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""citizen large hd display calculator with green on button""",train,calculator_I
+images/calculator_43.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""citizen large hd display calculator with green on button""",train,calculator_I
+images/calculator_44.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""citizen large hd display calculator with green on button""",train,calculator_I
+images/calculator_45.jpg,stationery_calculator,"""color:black;material:plastic;condition:new;shape:rectangular""","""citizen large hd display calculator with green on button""",train,calculator_I
+images/calculator_46.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""black casio s-v.r.a.m. scientific calculator with cover""",train,calculator_J
+images/calculator_47.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""black casio s-v.r.a.m. scientific calculator with cover""",train,calculator_J
+images/calculator_48.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""black casio s-v.r.a.m. scientific calculator with cover""",train,calculator_J
+images/calculator_49.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""black casio s-v.r.a.m. scientific calculator with cover""",train,calculator_J
+images/calculator_50.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""black casio s-v.r.a.m. scientific calculator with cover""",train,calculator_J
+images/calculator_51.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio natural-v.p.a.m scientific calculator with green on button and cover""",train,calculator_K
+images/calculator_52.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio natural-v.p.a.m scientific calculator with green on button and cover""",train,calculator_K
+images/calculator_53.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio natural-v.p.a.m scientific calculator with green on button and cover""",train,calculator_K
+images/calculator_54.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio natural-v.p.a.m scientific calculator with green on button and cover""",train,calculator_K
+images/calculator_55.jpg,stationery_calculator,"""color:black;material:plastic;condition:used;shape:rectangular""","""casio natural-v.p.a.m scientific calculator with green on button and cover""",train,calculator_K
+images/calculator_56.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio small palm size electronic calculator""",train,calculator_L
+images/calculator_57.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio small palm size electronic calculator""",train,calculator_L
+images/calculator_58.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio small palm size electronic calculator""",train,calculator_L
+images/calculator_59.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio small palm size electronic calculator""",train,calculator_L
+images/calculator_60.jpg,stationery_calculator,"""color:white;material:plastic;condition:new;shape:rectangular""","""casio small palm size electronic calculator""",train,calculator_L
+images/clothespin_01.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""used clothespin in white color""",train,clothespin_A
+images/clothespin_02.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""used clothespin in white color""",train,clothespin_A
+images/clothespin_03.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""used clothespin in white color""",train,clothespin_A
+images/clothespin_04.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""used clothespin in white color""",train,clothespin_A
+images/clothespin_05.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""used clothespin in white color""",train,clothespin_A
+images/clothespin_06.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color""",val,clothespin_B
+images/clothespin_07.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color""",val,clothespin_B
+images/clothespin_08.jpg,homestorage_clothespin,"""color:blue;material:plastic;condition:used;shape:A-shape ""","""used clothespin in blue color""",train,clothespin_C
+images/clothespin_09.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_D
+images/clothespin_10.jpg,homestorage_clothespin,"""color:blue;material:plastic;condition:used;shape:A-shape ""","""used clothespin in blue color held by hand""",train,clothespin_C
+images/clothespin_11.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color held by hand""",train,clothespin_E
+images/clothespin_12.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_F
+images/clothespin_13.jpg,homestorage_clothespin,"""color:green;material:plastic;condition:used;shape:A-shape ""","""used clothespin in green color""",val,clothespin_G
+images/clothespin_14.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color on a drying stand""",train,clothespin_F
+images/clothespin_15.jpg,homestorage_clothespin,"""color:green;material:plastic;condition:used;shape:A-shape ""","""used clothespin in green color""",train,clothespin_H
+images/clothespin_16.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""used clothespin in silven color on palm""",val,clothespin_I
+images/clothespin_17.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""used clothespin in silven color on palm""",val,clothespin_I
+images/clothespin_18.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""used clothespin in silven color on palm""",val,clothespin_I
+images/clothespin_19.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""used clothespin in silven color on palm""",val,clothespin_I
+images/clothespin_20.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""used clothespin in silven color on palm""",val,clothespin_I
+images/clothespin_21.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""heavier clothespin in silver color""",val,clothespin_J
+images/clothespin_22.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""heavier clothespin in silver color""",val,clothespin_J
+images/clothespin_23.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""heavier clothespin in silver color""",val,clothespin_J
+images/clothespin_24.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""heavier clothespin in silver color""",val,clothespin_J
+images/clothespin_25.jpg,homestorage_clothespin,"""color:silver;material:metal;condition:used;shape:A-shape ""","""heavier clothespin in silver color""",val,clothespin_J
+images/clothespin_26.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color held by hand""",train,clothespin_K
+images/clothespin_27.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_L
+images/clothespin_28.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_L
+images/clothespin_29.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_L
+images/clothespin_30.jpg,homestorage_clothespin,"""color:orange;material:plastic;condition:used;shape:A-shape ""","""two clothespin in orange color""",val,clothespin_M
+images/clothespin_31.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""broad mouth clothespin in white color""",train,clothespin_N
+images/clothespin_32.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""broad mouth clothespin in white color""",train,clothespin_N
+images/clothespin_33.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""broad mouth clothespin in white color""",train,clothespin_N
+images/clothespin_34.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""broad mouth clothespin in white color""",train,clothespin_N
+images/clothespin_35.jpg,homestorage_clothespin,"""color:white;material:plastic;condition:used;shape:A-shape ""","""broad mouth clothespin in white color""",train,clothespin_N
+images/clothespin_36.jpg,homestorage_clothespin,"""color:green;material:plastic;condition:used;shape:A-shape ""","""used clothespin in green color""",train,clothespin_O
+images/clothespin_37.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_P
+images/clothespin_38.jpg,homestorage_clothespin,"""color:orange;material:plastic;condition:used;shape:A-shape ""","""used clothespin in orange color""",train,clothespin_Q
+images/clothespin_39.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_P
+images/clothespin_40.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color""",train,clothespin_Q
+images/clothespin_41.jpg,homestorage_clothespin,"""color:blue;material:plastic;condition:used;shape:A-shape ""","""used clothespin in blue color""",train,clothespin_R
+images/clothespin_42.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_S
+images/clothespin_43.jpg,homestorage_clothespin,"""color:blue;material:plastic;condition:used;shape:A-shape ""","""used clothespin in blue color""",train,clothespin_T
+images/clothespin_44.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color""",train,clothespin_T
+images/clothespin_45.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color""",train,clothespin_T
+images/clothespin_46.jpg,homestorage_clothespin,"""color:blue;material:plastic;condition:used;shape:A-shape ""","""two clothespin in blue color""",train,clothespin_U
+images/clothespin_47.jpg,homestorage_clothespin,"""color:red;material:plastic;condition:used;shape:A-shape ""","""red clothespin adjacent to multiple clothespin""",train,clothespin_V
+images/clothespin_48.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color""",train,clothespin_W
+images/clothespin_49.jpg,homestorage_clothespin,"""color:red;material:plastic;condition:used;shape:A-shape ""","""red clothespin adjacent to multiple clothespin""",train,clothespin_V
+images/clothespin_50.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""red clothespin adjacent to multiple clothespin""",train,clothespin_W
+images/clothespin_51.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color""",train,clothespin_X
+images/clothespin_52.jpg,homestorage_clothespin,"""color:green;material:plastic;condition:used;shape:A-shape ""","""used clothespin in green color held by hand""",train,clothespin_Y
+images/clothespin_53.jpg,homestorage_clothespin,"""color:green;material:plastic;condition:used;shape:A-shape ""","""used clothespin in green color""",train,clothespin_Y
+images/clothespin_54.jpg,homestorage_clothespin,"""color:green;material:plastic;condition:used;shape:A-shape ""","""used clothespin in green color""",train,clothespin_Y
+images/clothespin_55.jpg,homestorage_clothespin,"""color:pink;material:plastic;condition:used;shape:A-shape ""","""used clothespin in pink color""",train,clothespin_Z
+images/clothespin_56.jpg,homestorage_clothespin,"""color:orange;material:plastic;condition:used;shape:A-shape ""","""used clothespin in orange color""",train,clothespin_AA
+images/clothespin_57.jpg,homestorage_clothespin,"""color:orange;material:plastic;condition:used;shape:A-shape ""","""used clothespin in orange color""",train,clothespin_AA
+images/clothespin_58.jpg,homestorage_clothespin,"""color:orange;material:plastic;condition:used;shape:A-shape ""","""used clothespin in orange color""",train,clothespin_AA
+images/clothespin_59.jpg,homestorage_clothespin,"""color:orange;material:plastic;condition:used;shape:A-shape ""","""used clothespin in orange color""",train,clothespin_AA
+images/clothespin_60.jpg,homestorage_clothespin,"""color:yellow;material:plastic;condition:used;shape:A-shape ""","""used clothespin in yellow color""",train,clothespin_AB
+images/cup_01.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""dual color cup with dominant color blue""",val,cup_A
+images/cup_02.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""dual color cup with dominant color blue""",val,cup_A
+images/cup_03.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""dual color cup with dominant color blue""",val,cup_A
+images/cup_04.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""dual color cup with dominant color blue""",val,cup_A
+images/cup_05.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""dual color cup with dominant color blue""",val,cup_A
+images/cup_06.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""white color cup with flower design""",train,cup_B
+images/cup_07.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""white color cup with flower design""",train,cup_B
+images/cup_08.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""white color cup with flower design""",train,cup_B
+images/cup_09.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""white color cup with flower design""",train,cup_B
+images/cup_10.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""white color cup with flower design""",train,cup_B
+images/cup_11.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""pink color cup with ridges""",val,cup_C
+images/cup_12.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""pink color cup with ridges""",val,cup_C
+images/cup_13.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""pink color cup with ridges""",val,cup_C
+images/cup_14.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""pink color cup with ridges""",val,cup_C
+images/cup_15.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""pink color cup with ridges""",val,cup_C
+images/cup_16.jpg,tableware_cup,"""color:white;material:metal;condition:new;shape:cylindrical""","""large size white color cup with big handle""",train,cup_D
+images/cup_17.jpg,tableware_cup,"""color:white;material:metal;condition:new;shape:cylindrical""","""large size white color cup with big handle""",train,cup_E
+images/cup_18.jpg,tableware_cup,"""color:white;material:metal;condition:new;shape:cylindrical""","""large size white color cup with big handle""",train,cup_E
+images/cup_19.jpg,tableware_cup,"""color:white;material:metal;condition:new;shape:cylindrical""","""large size white color cup with big handle""",train,cup_E
+images/cup_20.jpg,tableware_cup,"""color:white;material:metal;condition:new;shape:cylindrical""","""large size white color cup with big handle""",train,cup_E
+images/cup_21.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""simple cup with small handle in white color""",train,cup_F
+images/cup_22.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""simple cup with small handle in white color""",train,cup_F
+images/cup_23.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""simple cup with small handle in white color""",train,cup_F
+images/cup_24.jpg,tableware_cup,"""color:green;material:clay;condition:new;shape:cylindrical""","""simple cup with small handle in green color""",train,cup_G
+images/cup_25.jpg,tableware_cup,"""color:white;material:clay;condition:new;shape:cylindrical""","""simple cup with small handle in white color""",val,cup_H
+images/cup_26.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""cup with sipper and rubber for warmth protection""",train,cup_I
+images/cup_27.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""cup with sipper and rubber for warmth protection""",train,cup_I
+images/cup_28.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""cup with sipper and rubber for warmth protection""",train,cup_I
+images/cup_29.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""cup with sipper and rubber for warmth protection""",val,cup_J
+images/cup_30.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""cup with sipper and rubber for warmth protection""",val,cup_J
+images/cup_31.jpg,tableware_cup,"""color:black;material:clay;condition:new;shape:cylindrical""","""black cup with cover and short ridges""",train,cup_K
+images/cup_32.jpg,tableware_cup,"""color:black;material:clay;condition:new;shape:cylindrical""","""black cup with cover and short ridges""",train,cup_K
+images/cup_33.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""pink cup with cover and short ridges""",train,cup_L
+images/cup_34.jpg,tableware_cup,"""color:red;material:clay;condition:new;shape:cylindrical""","""red cup with cover and short ridges""",val,cup_M
+images/cup_35.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""pink cup with cover and short ridges""",train,cup_N
+images/cup_36.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""small blue cup with cover""",train,cup_O
+images/cup_37.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""small blue cup with cover""",train,cup_O
+images/cup_38.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""small blue cup with cover""",train,cup_O
+images/cup_39.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""small blue cup with cover""",train,cup_O
+images/cup_40.jpg,tableware_cup,"""color:blue;material:metal;condition:new;shape:cylindrical""","""small blue cup with cover""",train,cup_O
+images/cup_41.jpg,tableware_cup,"""color:green;material:clay;condition:new;shape:cylindrical""","""green cup with design on it""",train,cup_P
+images/cup_42.jpg,tableware_cup,"""color:green;material:clay;condition:new;shape:cylindrical""","""green cup with design on it""",train,cup_P
+images/cup_43.jpg,tableware_cup,"""color:green;material:clay;condition:new;shape:cylindrical""","""green cup with design on it""",train,cup_P
+images/cup_44.jpg,tableware_cup,"""color:green;material:clay;condition:new;shape:cylindrical""","""green cup with design on it""",train,cup_P
+images/cup_45.jpg,tableware_cup,"""color:green;material:clay;condition:new;shape:cylindrical""","""green cup with design on it""",train,cup_P
+images/cup_46.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""simple cup in pink color""",train,cup_Q
+images/cup_47.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""simple cup in pink color""",train,cup_Q
+images/cup_48.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""simple cup in pink color""",train,cup_Q
+images/cup_49.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""simple cup in pink color""",train,cup_Q
+images/cup_50.jpg,tableware_cup,"""color:pink;material:clay;condition:new;shape:cylindrical""","""simple cup in pink color""",train,cup_Q
+images/cup_51.jpg,tableware_cup,"""color:red;material:clay;condition:new;shape:cylindrical""","""simple cup in red color""",train,cup_R
+images/cup_52.jpg,tableware_cup,"""color:red;material:clay;condition:new;shape:cylindrical""","""simple cup in red color""",train,cup_R
+images/cup_53.jpg,tableware_cup,"""color:yellow;material:clay;condition:new;shape:cylindrical""","""simple cup in yellow color""",val,cup_S
+images/cup_54.jpg,tableware_cup,"""color:yellow;material:clay;condition:broken;shape:cylindrical""","""simple cup in yellow color""",val,cup_S
+images/cup_55.jpg,tableware_cup,"""color:orange;material:clay;condition:broken;shape:cylindrical""","""simple cup in orange color""",train,cup_T
+images/cup_56.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""blue cup with nice diamond design""",train,cup_U
+images/cup_57.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""blue cup with glossy finish""",train,cup_U
+images/cup_58.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""blue cup with nice diamond design""",train,cup_U
+images/cup_59.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""blue cup with glossy finish""",train,cup_U
+images/cup_60.jpg,tableware_cup,"""color:blue;material:clay;condition:new;shape:cylindrical""","""blue cup with glossy finish""",train,cup_U
+images/electric_kettle_01.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver finish""",val,electric_kettle_A
+images/electric_kettle_02.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver finish""",val,electric_kettle_A
+images/electric_kettle_03.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver finish""",val,electric_kettle_A
+images/electric_kettle_04.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver finish""",val,electric_kettle_A
+images/electric_kettle_05.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver finish""",val,electric_kettle_A
+images/electric_kettle_06.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""philips electric kettle in black color""",train,electric_kettle_B
+images/electric_kettle_07.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""philips electric kettle in black color""",train,electric_kettle_B
+images/electric_kettle_08.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""philips electric kettle in black color""",train,electric_kettle_B
+images/electric_kettle_09.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""philips electric kettle in black color""",train,electric_kettle_B
+images/electric_kettle_10.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""philips electric kettle in black color""",train,electric_kettle_B
+images/electric_kettle_11.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver color and removable top with handle""",train,electric_kettle_C
+images/electric_kettle_12.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver color and removable top with handle""",train,electric_kettle_C
+images/electric_kettle_13.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver color and removable top with handle""",train,electric_kettle_C
+images/electric_kettle_14.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver color and removable top with handle""",train,electric_kettle_C
+images/electric_kettle_15.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle in silver color and removable top with handle""",train,electric_kettle_C
+images/electric_kettle_16.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""large goodscity electric kettle with knob for temperature control""",train,electric_kettle_D
+images/electric_kettle_17.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""large goodscity electric kettle with knob for temperature control""",train,electric_kettle_D
+images/electric_kettle_18.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""large goodscity electric kettle with knob for temperature control""",train,electric_kettle_D
+images/electric_kettle_19.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""large goodscity electric kettle with knob for temperature control""",train,electric_kettle_D
+images/electric_kettle_20.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""large goodscity electric kettle with knob for temperature control""",train,electric_kettle_D
+images/electric_kettle_21.jpg,small_appliances_electric_kettle,"""color:transparent;material:metal;condition:new;shape:cylindrical""","""wipro see through electric kettle""",train,electric_kettle_E
+images/electric_kettle_22.jpg,small_appliances_electric_kettle,"""color:transparent;material:metal;condition:new;shape:cylindrical""","""wipro see through electric kettle""",train,electric_kettle_E
+images/electric_kettle_23.jpg,small_appliances_electric_kettle,"""color:transparent;material:metal;condition:new;shape:cylindrical""","""wipro see through electric kettle""",train,electric_kettle_E
+images/electric_kettle_24.jpg,small_appliances_electric_kettle,"""color:transparent;material:metal;condition:new;shape:cylindrical""","""wipro see through electric kettle""",train,electric_kettle_E
+images/electric_kettle_25.jpg,small_appliances_electric_kettle,"""color:transparent;material:metal;condition:new;shape:cylindrical""","""wipro see through electric kettle""",train,electric_kettle_E
+images/electric_kettle_26.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle in white color""",train,electric_kettle_F
+images/electric_kettle_27.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle in white color""",train,electric_kettle_F
+images/electric_kettle_28.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle in white color""",train,electric_kettle_F
+images/electric_kettle_29.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle in white color""",train,electric_kettle_F
+images/electric_kettle_30.jpg,small_appliances_electric_kettle,"""color:white;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle in white color""",train,electric_kettle_F
+images/electric_kettle_31.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in black color""",train,electric_kettle_G
+images/electric_kettle_32.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in black color""",train,electric_kettle_G
+images/electric_kettle_33.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in black color""",train,electric_kettle_G
+images/electric_kettle_34.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in black color""",train,electric_kettle_G
+images/electric_kettle_35.jpg,small_appliances_electric_kettle,"""color:black;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in black color""",train,electric_kettle_G
+images/electric_kettle_36.jpg,small_appliances_electric_kettle,"""color:blue;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in blue color""",train,electric_kettle_H
+images/electric_kettle_37.jpg,small_appliances_electric_kettle,"""color:blue;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in blue color""",train,electric_kettle_H
+images/electric_kettle_38.jpg,small_appliances_electric_kettle,"""color:blue;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in blue color""",train,electric_kettle_H
+images/electric_kettle_39.jpg,small_appliances_electric_kettle,"""color:blue;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in blue color""",train,electric_kettle_H
+images/electric_kettle_40.jpg,small_appliances_electric_kettle,"""color:blue;material:metal;condition:new;shape:cylindrical""","""havells electric kettle in blue color""",train,electric_kettle_H
+images/electric_kettle_41.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle with temperature control knob and removable top with handle""",val,electric_kettle_I
+images/electric_kettle_42.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle with temperature control knob and removable top with handle""",val,electric_kettle_I
+images/electric_kettle_43.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle with temperature control knob and removable top with handle""",val,electric_kettle_I
+images/electric_kettle_44.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle with temperature control knob and removable top with handle""",val,electric_kettle_I
+images/electric_kettle_45.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""prestige electric kettle with temperature control knob and removable top with handle""",val,electric_kettle_I
+images/electric_kettle_46.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle with temperature control knob and removable top""",train,electric_kettle_J
+images/electric_kettle_47.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle with temperature control knob and removable top""",train,electric_kettle_J
+images/electric_kettle_48.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle with temperature control knob and removable top""",train,electric_kettle_J
+images/electric_kettle_49.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle with temperature control knob and removable top""",train,electric_kettle_J
+images/electric_kettle_50.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""wipro electric kettle with temperature control knob and removable top""",train,electric_kettle_J
+images/electric_kettle_51.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""instant pot with multiple temperature control buttons""",train,electric_kettle_K
+images/electric_kettle_52.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""instant pot with multiple temperature control buttons""",train,electric_kettle_K
+images/electric_kettle_53.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""instant pot with multiple temperature control buttons""",train,electric_kettle_K
+images/electric_kettle_54.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""instant pot with multiple temperature control buttons""",train,electric_kettle_K
+images/electric_kettle_55.jpg,small_appliances_electric_kettle,"""color:silver;material:metal;condition:new;shape:cylindrical""","""instant pot with multiple temperature control buttons""",train,electric_kettle_K
+images/electric_kettle_56.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""agaro electric kettle with temperature control knob and ridges design""",val,electric_kettle_L
+images/electric_kettle_57.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""agaro electric kettle with temperature control knob and ridges design""",val,electric_kettle_L
+images/electric_kettle_58.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""agaro electric kettle with temperature control knob and ridges design""",val,electric_kettle_L
+images/electric_kettle_59.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""agaro electric kettle with temperature control knob and ridges design""",val,electric_kettle_L
+images/electric_kettle_60.jpg,small_appliances_electric_kettle,"""color:green;material:metal;condition:new;shape:cylindrical""","""agaro electric kettle with temperature control knob and ridges design""",val,electric_kettle_L
+images/mouse_01.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""wirless black mouse with rgb lighting and side clickers""",val,mouse_A
+images/mouse_02.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""wirless black mouse with rgb lighting and side clickers""",val,mouse_A
+images/mouse_03.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""wirless black mouse with rgb lighting and side clickers""",val,mouse_A
+images/mouse_04.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""wirless black mouse with rgb lighting and side clickers""",val,mouse_A
+images/mouse_05.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""wirless black mouse with rgb lighting and side clickers""",val,mouse_A
+images/mouse_06.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wired mouse""",train,mouse_B
+images/mouse_07.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wired mouse""",train,mouse_B
+images/mouse_08.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wired mouse""",train,mouse_B
+images/mouse_09.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wired mouse""",train,mouse_B
+images/mouse_10.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wired mouse""",train,mouse_B
+images/mouse_11.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""white mouse with button for senstivity control""",train,mouse_C
+images/mouse_12.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""white mouse with button for senstivity control""",train,mouse_C
+images/mouse_13.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""white mouse with button for senstivity control""",train,mouse_C
+images/mouse_14.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""white mouse with button for senstivity control""",train,mouse_C
+images/mouse_15.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""white mouse with button for senstivity control""",train,mouse_C
+images/mouse_16.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics wireless mouse with rgb light""",train,mouse_D
+images/mouse_17.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics wireless mouse with rgb light""",train,mouse_D
+images/mouse_18.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics wireless mouse with rgb light""",train,mouse_D
+images/mouse_19.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics wireless mouse with rgb light""",train,mouse_D
+images/mouse_20.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics wireless mouse with rgb light""",train,mouse_D
+images/mouse_21.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""simple white wireless mouse in elongated shape""",train,mouse_E
+images/mouse_22.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""simple white wireless mouse in elongated shape""",train,mouse_E
+images/mouse_23.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""simple white wireless mouse in elongated shape""",train,mouse_E
+images/mouse_24.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""simple white wireless mouse in elongated shape""",train,mouse_E
+images/mouse_25.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""simple white wireless mouse in elongated shape""",train,mouse_E
+images/mouse_26.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics black wired mouse for gaming""",train,mouse_F
+images/mouse_27.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics black wired mouse for gaming""",train,mouse_F
+images/mouse_28.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics black wired mouse for gaming""",train,mouse_F
+images/mouse_29.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics black wired mouse for gaming""",train,mouse_F
+images/mouse_30.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics black wired mouse for gaming""",train,mouse_F
+images/mouse_31.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""white wired gaming mouse with light flash and extra clickers""",val,mouse_G
+images/mouse_32.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""white wired gaming mouse with light flash and extra clickers""",val,mouse_G
+images/mouse_33.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""white wired gaming mouse with light flash and extra clickers""",val,mouse_G
+images/mouse_34.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""esports rgb wired mouse for general use""",train,mouse_H
+images/mouse_35.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""esports rgb wired mouse for general use""",train,mouse_H
+images/mouse_36.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wireless mouse for daily use""",train,mouse_I
+images/mouse_37.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wireless mouse for daily use""",train,mouse_I
+images/mouse_38.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wireless mouse for daily use""",train,mouse_I
+images/mouse_39.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wireless mouse for daily use""",train,mouse_I
+images/mouse_40.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""zebronics simple black wireless mouse for daily use""",train,mouse_I
+images/mouse_41.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""simple apple mouse for usage with mac""",train,mouse_J
+images/mouse_42.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""simple apple mouse for usage with mac""",train,mouse_J
+images/mouse_43.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""simple apple mouse for usage with mac""",train,mouse_J
+images/mouse_44.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""simple apple mouse for usage with mac""",train,mouse_J
+images/mouse_45.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""simple apple mouse for usage with mac""",train,mouse_J
+images/mouse_46.jpg,electronics_mouse,"""color:green;material:plastic;condition:new;shape:oval""","""dual color wireless mouse with dominant color green""",train,mouse_K
+images/mouse_47.jpg,electronics_mouse,"""color:green;material:plastic;condition:new;shape:oval""","""dual color wireless mouse with dominant color green""",train,mouse_K
+images/mouse_48.jpg,electronics_mouse,"""color:green;material:plastic;condition:new;shape:oval""","""dual color wireless mouse with dominant color green""",train,mouse_K
+images/mouse_49.jpg,electronics_mouse,"""color:green;material:plastic;condition:new;shape:oval""","""dual color wireless mouse with dominant color green""",train,mouse_K
+images/mouse_50.jpg,electronics_mouse,"""color:green;material:plastic;condition:new;shape:oval""","""dual color wireless mouse with dominant color green""",train,mouse_K
+images/mouse_51.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""slim and simple mouse for daily use in black""",val,mouse_L
+images/mouse_52.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""slim and simple mouse for daily use in black""",val,mouse_L
+images/mouse_53.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""slim and simple mouse for daily use in black""",val,mouse_L
+images/mouse_54.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""slim and simple mouse for daily use in black""",val,mouse_L
+images/mouse_55.jpg,electronics_mouse,"""color:black;material:plastic;condition:new;shape:oval""","""slim and simple mouse for daily use in black""",val,mouse_L
+images/mouse_56.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""slim and simple apple mouse for daily use in white""",train,mouse_M
+images/mouse_57.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""slim and simple apple mouse for daily use in white""",train,mouse_M
+images/mouse_58.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""slim and simple apple mouse for daily use in white""",train,mouse_M
+images/mouse_59.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""slim and simple apple mouse for daily use in white""",train,mouse_M
+images/mouse_60.jpg,electronics_mouse,"""color:white;material:plastic;condition:new;shape:oval""","""slim and simple apple mouse for daily use in white""",train,mouse_M
+images/pen_01.jpg,stationery_pen,"""color:black;material:metal;condition:used;shape:cylindrical","""black gel pen for daily use""",train,pen_A
+images/pen_02.jpg,stationery_pen,"""color:black;material:metal;condition:used;shape:cylindrical","""black body blue ink ball pen for daily use""",train,pen_A
+images/pen_03.jpg,stationery_pen,"""color:black;material:metal;condition:used;shape:cylindrical","""black body blue ink ball pen for daily use""",train,pen_A
+images/pen_04.jpg,stationery_pen,"""color:black;material:metal;condition:used;shape:cylindrical","""black body blue ink ball pen for daily use""",train,pen_A
+images/pen_05.jpg,stationery_pen,"""color:black;material:metal;condition:used;shape:cylindrical","""black body blue ink ball pen for daily use""",train,pen_A
+images/pen_06.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""oddy unique roller pen for daily use""",train,pen_B
+images/pen_07.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""black body blue ink ball pen for daily use""",train,pen_A
+images/pen_08.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""oddy unique roller pen for daily use""",train,pen_B
+images/pen_09.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""oddy unique roller pen for daily use""",train,pen_B
+images/pen_10.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""oddy unique roller pen for daily use""",train,pen_B
+images/pen_11.jpg,stationery_pen,"""color:white;material:plastic;condition:used;shape:cylindrical","""reynolds fine carbure ball pen""",train,pen_C
+images/pen_12.jpg,stationery_pen,"""color:white;material:plastic;condition:used;shape:cylindrical","""reynolds fine carbure ball pen""",train,pen_C
+images/pen_13.jpg,stationery_pen,"""color:white;material:plastic;condition:used;shape:cylindrical","""reynolds fine carbure ball pen""",train,pen_C
+images/pen_14.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""oddy unique roller pen for daily use""",train,pen_D
+images/pen_15.jpg,stationery_pen,"""color:white;material:plastic;condition:used;shape:cylindrical","""reynolds fine carbure ball pen""",train,pen_C
+images/pen_16.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""oddy unique roller pen for daily use""",val,pen_E
+images/pen_17.jpg,stationery_pen,"""color:white;material:plastic;condition:used;shape:cylindrical","""reynolds fine carbure ball pen""",train,pen_C
+images/pen_18.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""oddy unique roller pen for daily use""",val,pen_E
+images/pen_19.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""oddy unique roller pen for daily use""",val,pen_E
+images/pen_20.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot rt clicker gel pen""",val,pen_E
+images/pen_21.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot rt clicker gel pen""",val,pen_E
+images/pen_22.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v5 black liquid ink pen""",train,pen_F
+images/pen_23.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v5 black liquid ink pen""",train,pen_F
+images/pen_24.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v5 black liquid ink pen""",train,pen_F
+images/pen_25.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v5 black liquid ink pen""",train,pen_F
+images/pen_26.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v7 black liquid ink pen""",val,pen_G
+images/pen_27.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v7 black liquid ink pen""",val,pen_G
+images/pen_28.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v5 black liquid ink pen""",val,pen_G
+images/pen_29.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v7 black liquid ink pen""",val,pen_G
+images/pen_30.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v7 black liquid ink pen""",val,pen_G
+images/pen_31.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""black gel pen for daily use""",val,pen_H
+images/pen_32.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""pilot v7 black liquid ink pen""",val,pen_H
+images/pen_33.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""black gel pen for daily use""\",val,pen_H
+images/pen_34.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""black gel pen for daily use""",val,pen_H
+images/pen_35.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""black gel pen for daily use""",val,pen_H
+images/pen_36.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""faber castell roller gel pen""",train,pen_I
+images/pen_37.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""faber castell roller gel pen""",train,pen_I
+images/pen_38.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""faber castell roller gel pen""",train,pen_I
+images/pen_39.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""faber castell roller gel pen""",train,pen_I
+images/pen_40.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""schneider one sign pen in black""",train,pen_J
+images/pen_41.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""schneider one sign pen in black""",train,pen_J
+images/pen_42.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""faber castell roller gel pen""",train,pen_I
+images/pen_43.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""schneider one sign pen in black""",train,pen_J
+images/pen_44.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""schneider one sign pen in black""",train,pen_J
+images/pen_45.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v5 pen with liquid blue ink""",train,pen_K
+images/pen_46.jpg,stationery_pen,"""color:black;material:plastic;condition:used;shape:cylindrical","""schneider one sign pen in black""",train,pen_J
+images/pen_47.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v5 pen with liquid blue ink""",train,pen_K
+images/pen_48.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v5 pen with liquid blue ink""",train,pen_K
+images/pen_49.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v5 pen with liquid blue ink""",train,pen_K
+images/pen_50.jpg,stationery_pen,"""color:red;material:plastic;condition:used;shape:cylindrical","""uniball eye red pen micro tip""",train,pen_L
+images/pen_51.jpg,stationery_pen,"""color:red;material:plastic;condition:used;shape:cylindrical","""uniball eye red pen micro tip""",train,pen_L
+images/pen_52.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v5 pen with liquid blue ink""",train,pen_M
+images/pen_53.jpg,stationery_pen,"""color:red;material:plastic;condition:used;shape:cylindrical","""uniball eye red pen micro tip""",train,pen_L
+images/pen_54.jpg,stationery_pen,"""color:red;material:plastic;condition:used;shape:cylindrical","""uniball eye red pen micro tip""",train,pen_L
+images/pen_55.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v sign pen blue ink""",train,pen_M
+images/pen_56.jpg,stationery_pen,"""color:red;material:plastic;condition:used;shape:cylindrical","""uniball eye red pen micro tip""",train,pen_L
+images/pen_57.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v sign pen blue ink""",train,pen_M
+images/pen_58.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v sign pen blue ink""",train,pen_M
+images/pen_59.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v sign pen blue ink""",train,pen_M
+images/pen_60.jpg,stationery_pen,"""color:blue;material:plastic;condition:used;shape:cylindrical","""pilot v sign pen blue ink""",train,pen_M
+images/pill_strip_01.jpg,medical_pill_strip,"""color:black;material:plastic;condition:used;shape:rectangular","""sumo cold pills in black strip and silver back""",val,pill_strip_A
+images/pill_strip_02.jpg,medical_pill_strip,"""color:black;material:plastic;condition:used;shape:rectangular","""sumo cold pills in black strip and silver back""",val,pill_strip_A
+images/pill_strip_03.jpg,medical_pill_strip,"""color:black;material:plastic;condition:used;shape:rectangular","""sumo cold pills in black strip and silver back""",val,pill_strip_A
+images/pill_strip_04.jpg,medical_pill_strip,"""color:black;material:plastic;condition:used;shape:rectangular","""sumo cold pills in black strip and silver back""",val,pill_strip_A
+images/pill_strip_05.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""sumo cold pills in black strip and silver back""",train,pill_strip_B
+images/pill_strip_06.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""cipla cetrizine tablets in silver strip and yellow back""",train,pill_strip_C
+images/pill_strip_07.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""cipla cetrizine tablets in silver strip and yellow back""",train,pill_strip_C
+images/pill_strip_08.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""cipla cetrizine tablets in silver strip and yellow back""",train,pill_strip_C
+images/pill_strip_09.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""cipla cetrizine tablets in silver strip and yellow back""",train,pill_strip_C
+images/pill_strip_10.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""allegra 180 for anti allergy in silver strip""",train,pill_strip_B
+images/pill_strip_11.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""cipla cetrizine tablets in silver strip and yellow back""",train,pill_strip_C
+images/pill_strip_12.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""allegra 180 for anti allergy in silver strip""",train,pill_strip_B
+images/pill_strip_13.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""allegra 180 for anti allergy in silver strip""",train,pill_strip_B
+images/pill_strip_14.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""allegra 180 for anti allergy in silver strip""",train,pill_strip_B
+images/pill_strip_15.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""allegra 180 for anti allergy in silver strip""",train,pill_strip_B
+images/pill_strip_16.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""dolo 650 tablets for cold in blue strip""",train,pill_strip_D
+images/pill_strip_17.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""dolo 650 tablets for cold in blue strip""",train,pill_strip_D
+images/pill_strip_18.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""dolo 650 tablets for cold in blue strip""",train,pill_strip_D
+images/pill_strip_19.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""dolo 650 tablets for cold in blue strip""",train,pill_strip_D
+images/pill_strip_20.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""igni car 400 big tablets in silver strip""",val,pill_strip_E
+images/pill_strip_21.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""dolo 650 tablets for cold in blue strip""",train,pill_strip_D
+images/pill_strip_22.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""igni car 400 big tablets in silver strip""",val,pill_strip_E
+images/pill_strip_23.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""igni car 400 big tablets in silver strip""",val,pill_strip_E
+images/pill_strip_24.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""igni car 400 big tablets in silver strip""",val,pill_strip_E
+images/pill_strip_25.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""igni car 400 big tablets in silver strip""",val,pill_strip_E
+images/pill_strip_26.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""synaptic da pink pills in silver strip""",train,pill_strip_F
+images/pill_strip_27.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""synaptic da pink pills in silver strip""",train,pill_strip_F
+images/pill_strip_28.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""synaptic da pink pills in silver strip""",train,pill_strip_F
+images/pill_strip_29.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""synaptic da pink pills in silver strip""",train,pill_strip_F
+images/pill_strip_30.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""crocin 650 for cold in blue strip""",train,pill_strip_G
+images/pill_strip_31.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""synaptic da pink pills in silver strip""",train,pill_strip_F
+images/pill_strip_32.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""crocin 650 for cold in blue strip""",train,pill_strip_G
+images/pill_strip_33.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""crocin 650 for cold in blue strip""",train,pill_strip_G
+images/pill_strip_34.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""crocin 650 for cold in blue strip""",train,pill_strip_G
+images/pill_strip_35.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""moxigem 625 tablets in silver strip""",train,pill_strip_H
+images/pill_strip_36.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""moxigem 625 tablets in silver strip""",train,pill_strip_H
+images/pill_strip_37.jpg,medical_pill_strip,"""color:blue;material:plastic;condition:used;shape:rectangular","""crocin 650 for cold in blue strip""",train,pill_strip_G
+images/pill_strip_38.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""moxigem 625 tablets in silver strip""",train,pill_strip_I
+images/pill_strip_39.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""moxigem 625 tablets in silver strip""",train,pill_strip_I
+images/pill_strip_40.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""moxigem 625 tablets in silver strip""",train,pill_strip_I
+images/pill_strip_41.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""solhike d chewable tablets for cholestrol""",train,pill_strip_J
+images/pill_strip_42.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""solhike d chewable tablets for cholestrol""",train,pill_strip_J
+images/pill_strip_43.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""solhike d chewable tablets for cholestrol""",train,pill_strip_J
+images/pill_strip_44.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""solhike d chewable tablets for cholestrol""",train,pill_strip_J
+images/pill_strip_45.jpg,medical_pill_strip,"""color:green;material:plastic;condition:used;shape:rectangular","""venoxin sr pills in green strip""",train,pill_strip_K
+images/pill_strip_46.jpg,medical_pill_strip,"""color:green;material:plastic;condition:used;shape:rectangular","""venoxin sr pills in green strip""",train,pill_strip_K
+images/pill_strip_47.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""solhike d chewable tablets for cholestrol""",train,pill_strip_J
+images/pill_strip_48.jpg,medical_pill_strip,"""color:green;material:plastic;condition:used;shape:rectangular","""venoxin sr pills in green strip""",train,pill_strip_K
+images/pill_strip_49.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""venoxin sr pills in green strip""",train,pill_strip_K
+images/pill_strip_50.jpg,medical_pill_strip,"""color:green;material:plastic;condition:used;shape:rectangular","""venoxin sr pills in green strip""",train,pill_strip_K
+images/pill_strip_51.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""venlafaxine venlor xr capsule in silver strip""",train,pill_strip_L
+images/pill_strip_52.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""venlafaxine venlor xr capsule in silver strip""",train,pill_strip_L
+images/pill_strip_53.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""venlafaxine venlor xr capsule in silver strip""",train,pill_strip_L
+images/pill_strip_54.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""venlafaxine venlor xr capsule in silver strip""",train,pill_strip_L
+images/pill_strip_55.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""endoxifen tablets 8mg in silver strip""",val,pill_strip_M
+images/pill_strip_56.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""venlafaxine venlor xr capsule in silver strip""",train,pill_strip_L
+images/pill_strip_57.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""endoxifen tablets 8mg in silver strip""",val,pill_strip_M
+images/pill_strip_58.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""endoxifen tablets 8mg in silver strip""",val,pill_strip_M
+images/pill_strip_59.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""endoxifen tablets 8mg in silver strip""",val,pill_strip_M
+images/pill_strip_60.jpg,medical_pill_strip,"""color:silver;material:plastic;condition:used;shape:rectangular","""endoxifen tablets 8mg in silver strip""",val,pill_strip_M
+images/shuttlecock_01.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_A
+images/shuttlecock_02.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_A
+images/shuttlecock_03.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_A
+images/shuttlecock_04.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_A
+images/shuttlecock_05.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_A
+images/shuttlecock_06.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_B
+images/shuttlecock_07.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_B
+images/shuttlecock_08.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_B
+images/shuttlecock_09.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_B
+images/shuttlecock_10.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_B
+images/shuttlecock_11.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_C
+images/shuttlecock_12.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_C
+images/shuttlecock_13.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_C
+images/shuttlecock_14.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_C
+images/shuttlecock_15.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_C
+images/shuttlecock_16.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_D
+images/shuttlecock_17.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_D
+images/shuttlecock_18.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_D
+images/shuttlecock_19.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_D
+images/shuttlecock_20.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_D
+images/shuttlecock_21.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_E
+images/shuttlecock_22.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_E
+images/shuttlecock_23.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_E
+images/shuttlecock_24.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_E
+images/shuttlecock_25.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_E
+images/shuttlecock_26.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_F
+images/shuttlecock_27.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_F
+images/shuttlecock_28.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_F
+images/shuttlecock_29.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_F
+images/shuttlecock_30.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_F
+images/shuttlecock_31.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_G
+images/shuttlecock_32.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_G
+images/shuttlecock_33.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_G
+images/shuttlecock_34.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_G
+images/shuttlecock_35.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_G
+images/shuttlecock_36.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_H
+images/shuttlecock_37.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_H
+images/shuttlecock_38.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_H
+images/shuttlecock_39.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_H
+images/shuttlecock_40.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_H
+images/shuttlecock_41.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_I
+images/shuttlecock_42.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_I
+images/shuttlecock_43.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_I
+images/shuttlecock_44.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_I
+images/shuttlecock_45.jpg,sports_shuttlecock,"""color:white;material:feather;condition:new;shape:conical","""ducktail white feather shuttle cock for badmintion""",train,shuttlecock_I
+images/shuttlecock_46.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_J
+images/shuttlecock_47.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_J
+images/shuttlecock_48.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_J
+images/shuttlecock_49.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_J
+images/shuttlecock_50.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_J
+images/shuttlecock_51.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_K
+images/shuttlecock_52.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_K
+images/shuttlecock_53.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_K
+images/shuttlecock_54.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_K
+images/shuttlecock_55.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",train,shuttlecock_K
+images/shuttlecock_56.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_L
+images/shuttlecock_57.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_L
+images/shuttlecock_58.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_L
+images/shuttlecock_59.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_L
+images/shuttlecock_60.jpg,sports_shuttlecock,"""color:yellow;material:plastic;condition:new;shape:conical","""yellow plastic badmintion shuttle cock""",val,shuttlecock_L
+images/slippers_01.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""yoho blue slipper for general wear""",val,slippers_A
+images/slippers_02.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""yoho blue slipper for general wear""",val,slippers_A
+images/slippers_03.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""yoho blue slipper for general wear""",val,slippers_A
+images/slippers_04.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""yoho blue slipper for general wear""",val,slippers_A
+images/slippers_05.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""yoho blue slipper for general wear""",val,slippers_A
+images/slippers_06.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""yoho pink slipper for general wear""",train,slippers_B
+images/slippers_07.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""yoho pink slipper for general wear""",train,slippers_B
+images/slippers_08.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""yoho pink slipper for general wear""",train,slippers_B
+images/slippers_09.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""yoho pink slipper for general wear""",train,slippers_B
+images/slippers_10.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""yoho pink slipper for general wear""",train,slippers_B
+images/slippers_11.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""health fit slipper in black and purple band""",train,slippers_C
+images/slippers_12.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""health fit slipper in black and purple band""",train,slippers_C
+images/slippers_13.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""health fit slipper in black and purple band""",train,slippers_C
+images/slippers_14.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""health fit slipper in black and purple band""",train,slippers_C
+images/slippers_15.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""health fit slipper in black and purple band""",train,slippers_C
+images/slippers_16.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""ortho joy slipper in black reccomended by doctor""",train,slippers_D
+images/slippers_17.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""ortho joy slipper in black reccomended by doctor""",train,slippers_D
+images/slippers_18.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""ortho joy slipper in black reccomended by doctor""",train,slippers_D
+images/slippers_19.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""ortho joy slipper in black reccomended by doctor""",train,slippers_D
+images/slippers_20.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""ortho joy slipper in black reccomended by doctor""",train,slippers_D
+images/slippers_21.jpg,footwear_slippers,"""color:violet;material:rubber;condition:new;shape:elongated_oval","""afoam slipper in violet with comfort foam""",train,slippers_E
+images/slippers_22.jpg,footwear_slippers,"""color:violet;material:rubber;condition:new;shape:elongated_oval","""afoam slipper in violet with comfort foam""",train,slippers_E
+images/slippers_23.jpg,footwear_slippers,"""color:violet;material:rubber;condition:new;shape:elongated_oval","""afoam slipper in violet with comfort foam""",train,slippers_E
+images/slippers_24.jpg,footwear_slippers,"""color:violet;material:rubber;condition:new;shape:elongated_oval","""afoam slipper in violet with comfort foam""",train,slippers_E
+images/slippers_25.jpg,footwear_slippers,"""color:violet;material:rubber;condition:new;shape:elongated_oval","""afoam slipper in violet with comfort foam""",train,slippers_E
+images/slippers_26.jpg,footwear_slippers,"""color:brown;material:rubber;condition:new;shape:elongated_oval","""health fit comfort slipper in brown""",val,slippers_F
+images/slippers_27.jpg,footwear_slippers,"""color:brown;material:rubber;condition:new;shape:elongated_oval","""health fit comfort slipper in brown""",val,slippers_F
+images/slippers_28.jpg,footwear_slippers,"""color:brown;material:rubber;condition:new;shape:elongated_oval","""health fit comfort slipper in brown""",val,slippers_F
+images/slippers_29.jpg,footwear_slippers,"""color:brown;material:rubber;condition:new;shape:elongated_oval","""health fit comfort slipper in brown""",val,slippers_F
+images/slippers_30.jpg,footwear_slippers,"""color:brown;material:rubber;condition:new;shape:elongated_oval","""health fit comfort slipper in brown""",val,slippers_F
+images/slippers_31.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho foam cross band slipper in white""",train,slippers_G
+images/slippers_32.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho foam cross band slipper in white""",train,slippers_G
+images/slippers_33.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho foam cross band slipper in white""",train,slippers_G
+images/slippers_34.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho foam cross band slipper in white""",train,slippers_G
+images/slippers_35.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho foam cross band slipper in white""",train,slippers_G
+images/slippers_36.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho slipper with flower design""",train,slippers_H
+images/slippers_37.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho slipper with flower design""",train,slippers_H
+images/slippers_38.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho slipper with flower design""",train,slippers_H
+images/slippers_39.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho slipper with flower design""",train,slippers_H
+images/slippers_40.jpg,footwear_slippers,"""color:white;material:rubber;condition:new;shape:elongated_oval","""yoho slipper with flower design""",train,slippers_H
+images/slippers_41.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""ortho rest slipper in purple""",val,slippers_I
+images/slippers_42.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""ortho rest slipper in purple""",val,slippers_I
+images/slippers_43.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""ortho rest slipper in purple""",val,slippers_I
+images/slippers_44.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""ortho rest slipper in purple""",val,slippers_I
+images/slippers_45.jpg,footwear_slippers,"""color:pink;material:rubber;condition:new;shape:elongated_oval","""ortho rest slipper in purple""",val,slippers_I
+images/slippers_46.jpg,footwear_slippers,"""color:orange;material:rubber;condition:new;shape:elongated_oval","""doctor slipper for comfort in orange""",train,slippers_J
+images/slippers_47.jpg,footwear_slippers,"""color:orange;material:rubber;condition:new;shape:elongated_oval","""doctor slipper for comfort in orange""",train,slippers_J
+images/slippers_48.jpg,footwear_slippers,"""color:orange;material:rubber;condition:new;shape:elongated_oval","""doctor slipper for comfort in orange""",train,slippers_J
+images/slippers_49.jpg,footwear_slippers,"""color:orange;material:rubber;condition:new;shape:elongated_oval","""doctor slipper for comfort in orange""",train,slippers_J
+images/slippers_50.jpg,footwear_slippers,"""color:orange;material:rubber;condition:new;shape:elongated_oval","""doctor slipper for comfort in orange""",train,slippers_J
+images/slippers_51.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""slipper in black with zebra design band""",train,slippers_K
+images/slippers_52.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""slipper in black with zebra design band""",train,slippers_K
+images/slippers_53.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""slipper in black with zebra design band""",train,slippers_K
+images/slippers_54.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""slipper in black with zebra design band""",train,slippers_K
+images/slippers_55.jpg,footwear_slippers,"""color:black;material:rubber;condition:new;shape:elongated_oval","""slipper in black with zebra design band""",train,slippers_K
+images/slippers_56.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""slipper in black with flower design band""",train,slippers_L
+images/slippers_57.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""slipper in black with flower design band""",train,slippers_L
+images/slippers_58.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""slipper in black with flower design band""",train,slippers_L
+images/slippers_59.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""slipper in black with flower design band""",train,slippers_L
+images/slippers_60.jpg,footwear_slippers,"""color:blue;material:rubber;condition:new;shape:elongated_oval","""slipper in black with flower design band""",train,slippers_L
+images/sneakers_01.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air force one in black""",train,sneakers_A
+images/sneakers_02.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air force one in black""",train,sneakers_A
+images/sneakers_03.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air force one in black""",train,sneakers_A
+images/sneakers_04.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air force one in black""",train,sneakers_A
+images/sneakers_05.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air force one in black""",train,sneakers_A
+images/sneakers_06.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""zudio general wear sneaker in white""",train,sneakers_B
+images/sneakers_07.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""zudio general wear sneaker in white""",train,sneakers_B
+images/sneakers_08.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""zudio general wear sneaker in white""",train,sneakers_B
+images/sneakers_09.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""zudio general wear sneaker in white""",train,sneakers_B
+images/sneakers_10.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""zudio general wear sneaker in white""",train,sneakers_B
+images/sneakers_11.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""new balance sneakers in black""",train,sneakers_C
+images/sneakers_12.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""new balance sneakers in black""",train,sneakers_C
+images/sneakers_13.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""new balance sneakers in black""",train,sneakers_C
+images/sneakers_14.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""new balance sneakers in black""",train,sneakers_C
+images/sneakers_15.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""new balance sneakers in black""",train,sneakers_C
+images/sneakers_16.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""yeezy boost sneaker in black""",train,sneakers_D
+images/sneakers_17.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""yeezy boost sneaker in black""",train,sneakers_D
+images/sneakers_18.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""yeezy boost sneaker in black""",train,sneakers_D
+images/sneakers_19.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""yeezy boost sneaker in black""",train,sneakers_D
+images/sneakers_20.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""yeezy boost sneaker in black""",train,sneakers_D
+images/sneakers_21.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air jordan one in black""",train,sneakers_E
+images/sneakers_22.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air jordan one in black""",train,sneakers_E
+images/sneakers_23.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air jordan one in black""",train,sneakers_E
+images/sneakers_24.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air jordan one in black""",train,sneakers_E
+images/sneakers_25.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""nike air jordan one in black""",train,sneakers_E
+images/sneakers_26.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""black sneaker with heavy chuck sole""",train,sneakers_F
+images/sneakers_27.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""black sneaker with heavy chuck sole""",train,sneakers_F
+images/sneakers_28.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""black sneaker with heavy chuck sole""",train,sneakers_F
+images/sneakers_29.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""black sneaker with heavy chuck sole""",train,sneakers_F
+images/sneakers_30.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""black sneaker with heavy chuck sole""",train,sneakers_F
+images/sneakers_31.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""red tape sneakers for casual wear in white""",val,sneakers_G
+images/sneakers_32.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""red tape sneakers for casual wear in white""",val,sneakers_G
+images/sneakers_33.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""red tape sneakers for casual wear in white""",val,sneakers_G
+images/sneakers_34.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""red tape sneakers for casual wear in white""",val,sneakers_G
+images/sneakers_35.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""red tape sneakers for casual wear in white""",val,sneakers_G
+images/sneakers_36.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""skechers high top sneakers in black""",val,sneakers_H
+images/sneakers_37.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""skechers high top sneakers in black""",val,sneakers_H
+images/sneakers_38.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""skechers high top sneakers in black""",val,sneakers_H
+images/sneakers_39.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""skechers high top sneakers in black""",val,sneakers_H
+images/sneakers_40.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""skechers high top sneakers in black""",val,sneakers_H
+images/sneakers_41.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""campus high top sneakers in white""",train,sneakers_I
+images/sneakers_42.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""campus high top sneakers in white""",train,sneakers_I
+images/sneakers_43.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""campus high top sneakers in white""",train,sneakers_I
+images/sneakers_44.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""campus high top sneakers in white""",train,sneakers_I
+images/sneakers_45.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""campus high top sneakers in white""",train,sneakers_I
+images/sneakers_46.jpg,footwear_sneakers,"""color:green;material:leather;condition:used;shape:elongated_oval","""uspa high top sneakers in green""",val,sneakers_J
+images/sneakers_47.jpg,footwear_sneakers,"""color:green;material:leather;condition:used;shape:elongated_oval","""uspa high top sneakers in green""",val,sneakers_J
+images/sneakers_48.jpg,footwear_sneakers,"""color:green;material:leather;condition:used;shape:elongated_oval","""uspa high top sneakers in green""",val,sneakers_J
+images/sneakers_49.jpg,footwear_sneakers,"""color:green;material:leather;condition:used;shape:elongated_oval","""uspa high top sneakers in green""",val,sneakers_J
+images/sneakers_50.jpg,footwear_sneakers,"""color:green;material:leather;condition:used;shape:elongated_oval","""uspa high top sneakers in green""",val,sneakers_J
+images/sneakers_51.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""onitsuka tiger sneakers in black""",train,sneakers_K
+images/sneakers_52.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""onitsuka tiger sneakers in black""",train,sneakers_K
+images/sneakers_53.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""onitsuka tiger sneakers in black""",train,sneakers_K
+images/sneakers_54.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""onitsuka tiger sneakers in black""",train,sneakers_K
+images/sneakers_55.jpg,footwear_sneakers,"""color:black;material:leather;condition:used;shape:elongated_oval","""onitsuka tiger sneakers in black""",train,sneakers_K
+images/sneakers_56.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""nike air force one in white""",train,sneakers_L
+images/sneakers_57.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""nike air force one in white""",train,sneakers_L
+images/sneakers_58.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""nike air force one in white""",train,sneakers_L
+images/sneakers_59.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""nike air force one in white""",train,sneakers_L
+images/sneakers_60.jpg,footwear_sneakers,"""color:white;material:leather;condition:used;shape:elongated_oval","""nike air force one in white""",train,sneakers_L

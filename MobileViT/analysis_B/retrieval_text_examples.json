@@ -1,0 +1,56 @@
+{
+  "best": [
+    {
+      "path": "images/Team18_Footwear_Sneakers_033.jpg",
+      "caption": "Side view of sneakers with a thick sole.",
+      "sim": 0.8929896950721741
+    },
+    {
+      "path": "images/team5_pill_strip_H3.jpg",
+      "caption": "blue tablets",
+      "sim": 0.8904410600662231
+    },
+    {
+      "path": "images/team3_cup_008.jpg",
+      "caption": "A new blue textured ceramic cup with handle",
+      "sim": 0.8728175163269043
+    },
+    {
+      "path": "images/team3_pen_013.jpg",
+      "caption": "An old transparent pen of plastic material with a plain pattern, with_cap .",
+      "sim": 0.864303469657898
+    },
+    {
+      "path": "images/Team18_Stationery_Pen_013.jpg",
+      "caption": "Blue plastic pen with a silver clip.",
+      "sim": 0.861203670501709
+    }
+  ],
+  "worst": [
+    {
+      "path": "images/Team1_mouse_H_1_096.jpg",
+      "caption": "black mouse on a blue-red-black fabric",
+      "sim": -0.18801575899124146
+    },
+    {
+      "path": "images/team10_stationery_pen_004.jpg",
+      "caption": "new pen with black plastic body",
+      "sim": -0.11654722690582275
+    },
+    {
+      "path": "images/team10_stationery_pen_003.jpg",
+      "caption": "new black pen showing its small design",
+      "sim": -0.11444774270057678
+    },
+    {
+      "path": "images/Team12_Food_storage_Kettle_008.jpg",
+      "caption": "An irregular, spherical silver metal kettle.",
+      "sim": -0.10676734894514084
+    },
+    {
+      "path": "images/team10_stationery_pen_006.jpg",
+      "caption": "small silver pen made of metal",
+      "sim": -0.0959404855966568
+    }
+  ]
+}

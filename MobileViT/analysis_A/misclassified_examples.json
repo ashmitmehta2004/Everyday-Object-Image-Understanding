@@ -1,0 +1,102 @@
+[
+  {
+    "path": "images/calculator_11.jpg",
+    "true": "stationery_calculator",
+    "pred": "electronics_mouse"
+  },
+  {
+    "path": "images/calculator_14.jpg",
+    "true": "stationery_calculator",
+    "pred": "small_appliances_electric_kettle"
+  },
+  {
+    "path": "images/clothespin_06.jpg",
+    "true": "homestorage_clothespin",
+    "pred": "sports_shuttlecock"
+  },
+  {
+    "path": "images/clothespin_07.jpg",
+    "true": "homestorage_clothespin",
+    "pred": "sports_shuttlecock"
+  },
+  {
+    "path": "images/clothespin_16.jpg",
+    "true": "homestorage_clothespin",
+    "pred": "electronics_mouse"
+  },
+  {
+    "path": "images/clothespin_18.jpg",
+    "true": "homestorage_clothespin",
+    "pred": "medical_pill_strip"
+  },
+  {
+    "path": "images/clothespin_19.jpg",
+    "true": "homestorage_clothespin",
+    "pred": "stationery_calculator"
+  },
+  {
+    "path": "images/clothespin_21.jpg",
+    "true": "homestorage_clothespin",
+    "pred": "footwear_sneakers"
+  },
+  {
+    "path": "images/clothespin_23.jpg",
+    "true": "homestorage_clothespin",
+    "pred": "footwear_slippers"
+  },
+  {
+    "path": "images/clothespin_25.jpg",
+    "true": "homestorage_clothespin",
+    "pred": "electronics_mouse"
+  },
+  {
+    "path": "images/cup_04.jpg",
+    "true": "tableware_cup",
+    "pred": "electronics_mouse"
+  },
+  {
+    "path": "images/cup_05.jpg",
+    "true": "tableware_cup",
+    "pred": "homestorage_clothespin"
+  },
+  {
+    "path": "images/cup_13.jpg",
+    "true": "tableware_cup",
+    "pred": "homestorage_clothespin"
+  },
+  {
+    "path": "images/cup_25.jpg",
+    "true": "tableware_cup",
+    "pred": "small_appliances_electric_kettle"
+  },
+  {
+    "path": "images/cup_30.jpg",
+    "true": "tableware_cup",
+    "pred": "homestorage_clothespin"
+  },
+  {
+    "path": "images/cup_53.jpg",
+    "true": "tableware_cup",
+    "pred": "sports_shuttlecock"
+  },
+  {
+    "path": "images/electric_kettle_01.jpg",
+    "true": "small_appliances_electric_kettle",
+    "pred": "stationery_calculator"
+  },
+  {
+    "path": "images/electric_kettle_02.jpg",
+    "true": "small_appliances_electric_kettle",
+    "pred": "stationery_calculator"
+  },
+  {
+    "path": "images/electric_kettle_03.jpg",
+    "true": "small_appliances_electric_kettle",
+    "pred": "stationery_calculator"
+  },
+  {
+    "path": "images/electric_kettle_04.jpg",
+    "true": "small_appliances_electric_kettle",
+    "pred": "electronics_mouse"
+  }
+]

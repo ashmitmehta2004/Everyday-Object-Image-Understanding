@@ -1,0 +1,223 @@
+{
+  "class_names": [
+    "electronics_mouse",
+    "footwear_slippers",
+    "footwear_sneakers",
+    "homestorage_clothespin",
+    "medical_pill_strip",
+    "small_appliances_electric_kettle",
+    "sports_shuttlecock",
+    "stationery_calculator",
+    "stationery_pen",
+    "tableware_cup"
+  ],
+  "attr_heads": {
+    "\"color": {
+      "type": "bce",
+      "values": [
+        "black",
+        "blue",
+        "brown",
+        "green",
+        "multicolor",
+        "orange",
+        "pink",
+        "red",
+        "silver",
+        "transparent",
+        "unknown",
+        "violet",
+        "white",
+        "yellow"
+      ]
+    },
+    "color": {
+      "type": "bce",
+      "values": [
+        "black",
+        "black,size:small,condition:unknown,material:plastic",
+        "blue",
+        "blue,size:medium,condition:new,material:mesh",
+        "blue,size:medium,condition:used,material:mesh",
+        "blue,size:small,condition:unknown,material:plastic",
+        "blue,size:small,condition:used,material:plastic",
+        "brown",
+        "brown,size:medium,condition:used,material:leather",
+        "clear",
+        "dark blue",
+        "dark_blue,size:small,condition:new,material:plastic",
+        "gray",
+        "green",
+        "green,size:medium,condition:new,material:mesh",
+        "green,size:small,condition:unknown,material:plastic",
+        "grey",
+        "grey,size:medium,condition:used,material:mesh",
+        "grey,size:small,condition:used,material:plastic",
+        "light blue",
+        "light_green,size:medium,condition:used,material:mesh",
+        "multi-color",
+        "multicolor",
+        "neon_yellow,size:small,condition:used,material:plastic",
+        "orange",
+        "pink",
+        "purple",
+        "red",
+        "silver",
+        "transparent",
+        "unknown",
+        "unknown,size:medium,condition:used,material:mesh",
+        "unknown,size:medium,condition:used,material:rubber",
+        "unknown,size:small,condition:unknown,material:plastic",
+        "white",
+        "white,size:medium,condition:new,material:canvas",
+        "white,size:medium,condition:new,material:mesh",
+        "white,size:medium,condition:used,material:mesh",
+        "white,size:small,condition:unknown,material:plastic",
+        "yellow"
+      ]
+    },
+    "colour": {
+      "type": "bce",
+      "values": [
+        "\"beige\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"black\", material: \"ceramic\", condition: \"new\"",
+        "\"blue\", material: \"ceramic\", condition: \"new\"",
+        "\"blue\", material: \"plastic\", condition: \"new\"",
+        "\"blue\", material: \"plastic\", condition: \"worn\"",
+        "\"brown\", material: \"ceramic\", condition: \"new\"",
+        "\"brown\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"green\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"green\", material: \"plastic\", condition: \"new\"",
+        "\"green\", material: \"plastic\", condition: \"well_maintained\"",
+        "\"green\", material: \"plastic\", condition: \"worn\"",
+        "\"grey\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"grey\", material: \"metal\", condition: \"new\"",
+        "\"multi_colour\", material: \"ceramic\", condition: \"new\"",
+        "\"multi_colour\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"orange\", material: \"ceramic\", condition: \"new\"",
+        "\"orange\", material: \"plastic\", condition: \"new\"",
+        "\"pink\", material: \"ceramic\", condition: \"new\"",
+        "\"pink\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"pink\", material: \"plastic\", condition: \"new\"",
+        "\"purple\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"red\", material: \"ceramic\", condition: \"new\"",
+        "\"red\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"red\", material: \"plastic\", condition: \"new\"",
+        "\"transparent\", material: \"plastic\", condition: \"new\"",
+        "\"white\", material: \"ceramic\", condition: \"new\"",
+        "\"white\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"white\", material: \"plastic\", condition: \"new\"",
+        "\"yellow\", material: \"ceramic\", condition: \"new\"",
+        "\"yellow\", material: \"ceramic\", condition: \"well_maintained\"",
+        "\"yellow\", material: \"plastic\", condition: \"well_maintained\"",
+        "\"yellow\", material: \"plastic\", condition: \"worn\"",
+        "black",
+        "blue",
+        "brown",
+        "green",
+        "multi-colored",
+        "orange",
+        "pink",
+        "purple",
+        "red",
+        "silver",
+        "white",
+        "yellow"
+      ]
+    },
+    "condition": {
+      "type": "softmax",
+      "values": [
+        "broken",
+        "new",
+        "new\"",
+        "new,size:medium",
+        "new,size:small",
+        "old",
+        "old\"",
+        "unknown",
+        "used",
+        "used,size:small",
+        "worn"
+      ]
+    },
+    "features": {
+      "type": "softmax",
+      "values": [
+        "with_cap",
+        "with_handle",
+        "with_laces",
+        "without_cap",
+        "without_laces"
+      ]
+    },
+    "material": {
+      "type": "bce",
+      "values": [
+        "canvas",
+        "ceramic",
+        "clay",
+        "fabric",
+        "feather",
+        "glass",
+        "leather",
+        "metal",
+        "plastic",
+        "plastic and metal",
+        "rubber",
+        "suede",
+        "synthetic",
+        "unknown",
+        "velvet",
+        "wood",
+        "wooden"
+      ]
+    },
+    "pattern": {
+      "type": "softmax",
+      "values": [
+        "patterned",
+        "plain",
+        "striped",
+        "textured",
+        "unknown"
+      ]
+    },
+    "shape": {
+      "type": "bce",
+      "values": [
+        "A-shape \"",
+        "conical",
+        "cylindrical",
+        "cylindrical\"",
+        "ellipse",
+        "elongated_oval",
+        "ergonomic, curved",
+        "irregular",
+        "irregular, spherical",
+        "oval\"",
+        "rectangular",
+        "rectangular\"",
+        "rectangular, flat"
+      ]
+    },
+    "size": {
+      "type": "softmax",
+      "values": [
+        "large",
+        "medium",
+        "small",
+        "unknown"
+      ]
+    },
+    "style": {
+      "type": "softmax",
+      "values": [
+        "casual",
+        "modern",
+        "sports"
+      ]
+    }
+  },
+  "emb_dim": 128
+}

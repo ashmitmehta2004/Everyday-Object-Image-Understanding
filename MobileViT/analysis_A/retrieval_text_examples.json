@@ -1,0 +1,56 @@
+{
+  "best": [
+    {
+      "path": "images/pen_35.jpg",
+      "caption": "\"black gel pen for daily use\"",
+      "sim": 0.7621063590049744
+    },
+    {
+      "path": "images/pen_31.jpg",
+      "caption": "\"black gel pen for daily use\"",
+      "sim": 0.7411120533943176
+    },
+    {
+      "path": "images/pen_33.jpg",
+      "caption": "\"black gel pen for daily use\"\\",
+      "sim": 0.7199501991271973
+    },
+    {
+      "path": "images/pen_18.jpg",
+      "caption": "\"oddy unique roller pen for daily use\"",
+      "sim": 0.7177266478538513
+    },
+    {
+      "path": "images/clothespin_17.jpg",
+      "caption": "\"used clothespin in silven color on palm\"",
+      "sim": 0.7152022123336792
+    }
+  ],
+  "worst": [
+    {
+      "path": "images/mouse_55.jpg",
+      "caption": "\"slim and simple mouse for daily use in black\"",
+      "sim": -0.12176531553268433
+    },
+    {
+      "path": "images/electric_kettle_04.jpg",
+      "caption": "\"prestige electric kettle in silver finish\"",
+      "sim": -0.12158674746751785
+    },
+    {
+      "path": "images/clothespin_19.jpg",
+      "caption": "\"used clothespin in silven color on palm\"",
+      "sim": -0.11901251971721649
+    },
+    {
+      "path": "images/clothespin_18.jpg",
+      "caption": "\"used clothespin in silven color on palm\"",
+      "sim": -0.11232441663742065
+    },
+    {
+      "path": "images/cup_25.jpg",
+      "caption": "\"simple cup with small handle in white color\"",
+      "sim": -0.06438613682985306
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "path": "images/team14_slippers (13).jpg",
+    "true": "footwear_slippers",
+    "pred": "stationery_pen"
+  },
+  {
+    "path": "images/team14_slippers (21).jpg",
+    "true": "footwear_slippers",
+    "pred": "sports_shuttlecock"
+  },
+  {
+    "path": "images/team14_slippers (25).jpg",
+    "true": "footwear_slippers",
+    "pred": "footwear_sneakers"
+  },
+  {
+    "path": "images/team14_slippers (32).jpg",
+    "true": "footwear_slippers",
+    "pred": "electronics_mouse"
+  },
+  {
+    "path": "images/team14_slippers (39).jpg",
+    "true": "footwear_slippers",
+    "pred": "tableware_cup"
+  },
+  {
+    "path": "images/team14_slippers (48).jpg",
+    "true": "footwear_slippers",
+    "pred": "electronics_mouse"
+  },
+  {
+    "path": "images/team14_pen (6).jpg",
+    "true": "stationery_pen",
+    "pred": "footwear_slippers"
+  },
+  {
+    "path": "images/team3_cup_038.jpg",
+    "true": "tableware_cup",
+    "pred": "homestorage_clothespin"
+  },
+  {
+    "path": "images/team3_cup_048.jpg",
+    "true": "tableware_cup",
+    "pred": "stationery_calculator"
+  },
+  {
+    "path": "images/team3_pen_023.jpg",
+    "true": "stationery_pen",
+    "pred": "tableware_cup"
+  },
+  {
+    "path": "images/team3_pen_031.jpg",
+    "true": "stationery_pen",
+    "pred": "stationery_calculator"
+  },
+  {
+    "path": "images/team3_pen_032.jpg",
+    "true": "stationery_pen",
+    "pred": "stationery_calculator"
+  },
+  {
+    "path": "images/team9_calculator_03_c.jpg",
+    "true": "stationery_calculator",
+    "pred": "medical_pill_strip"
+  },
+  {
+    "path": "images/team9_calculator_06_e.jpg",
+    "true": "stationery_calculator",
+    "pred": "small_appliances_electric_kettle"
+  },
+  {
+    "path": "images/team9_calculator_07_d.jpg",
+    "true": "stationery_calculator",
+    "pred": "medical_pill_strip"
+  },
+  {
+    "path": "images/team9_calculator_10_b.jpg",
+    "true": "stationery_calculator",
+    "pred": "tableware_cup"
+  },
+  {
+    "path": "images/team9_cup_06_a.jpg",
+    "true": "tableware_cup",
+    "pred": "stationery_calculator"
+  },
+  {
+    "path": "images/team9_cup_09_b.jpg",
+    "true": "tableware_cup",
+    "pred": "electronics_mouse"
+  },
+  {
+    "path": "images/team9_cup_13_d.jpg",
+    "true": "tableware_cup",
+    "pred": "electronics_mouse"
+  },
+  {
+    "path": "images/team9_mouse_02_b.jpg",
+    "true": "electronics_mouse",
+    "pred": "tableware_cup"
+  }
+]
